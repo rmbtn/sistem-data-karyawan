@@ -2,12 +2,12 @@
 
 Aplikasi sederhana dengan tampilan jendela (GUI Tkinter) untuk mengelola data karyawan.
 
-- Nama : [Noel Rambitan]
-- NIM  : [25210104]
+- Nama : Noel Rambitan
+- NIM  : 25210104
 
 ## Link
-- Repositori GitHub : [ISI LINK GITHUB]
-- Google Drive (mentahan aplikasi) : [ISI LINK DRIVE]
+- Repositori GitHub : [https://github.com/rmbtn/sistem-data-karyawan]
+- Google Drive (mentahan aplikasi) : [https://drive.google.com/drive/folders/1Ra5yo6Txxh1oF68mJDts5JQiwrt3pHVx?usp=sharing]
 
 ## Fitur (CRUD)
 | Tombol | Fungsi | Perintah SQL |
@@ -27,7 +27,7 @@ Aplikasi sederhana dengan tampilan jendela (GUI Tkinter) untuk mengelola data ka
 2. Buka phpMyAdmin (`localhost/phpmyadmin`), klik **Impor**, pilih `db_karyawan.sql`, lalu **Kirim**.
 3. Install library:
    ```
-   pip install -r requirements.txt
+   pip install mysql-connector-python
    ```
 4. Jalankan aplikasi:
    ```
